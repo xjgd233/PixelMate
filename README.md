@@ -1,27 +1,22 @@
 # PixelMate
 
-**一张图，一把尺，一支吸管。**
+检查网页还原度时，把页面截图拖进 PixelMate，按住 Shift 从一个按钮边缘拖到另一个边缘，就能读出水平间距。测量按原图像素计算，放大画布后数值也保持一致。
 
-PixelMate 是一款面向网页开发、UI 设计、切图和素材检查的轻量桌面工具。
-不用打开大型设计软件，也不用把截图传到网页：在同一个窗口里就能测量真实像素距离、
-读取原始颜色、放大检查细节、添加文字批注，并按原分辨率导出 PNG。
+![在 PixelMate 里测量两点间的距离](docs/images/pixelmate-measurement.png)
 
-测量和批注不会改写源文件，图片也始终留在本机。
+[下载 Windows 离线版](https://github.com/xjgd233/PixelMate/releases/latest) · [macOS 从源码运行](#快速开始) · [查看快捷键](#快捷键)
 
-> PixelMate is a privacy-first desktop image inspector for pixel-accurate
-> measurement, color sampling, and annotation.
-
-![PixelMate macOS 主界面](docs/images/pixelmate-overview.png)
+测完间距，还可以把指针移到边缘查看原始颜色，在图上写下修改意见，然后按原分辨率导出 PNG。源图片保存在本机。
 
 ## 界面预览
 
 <table>
   <tr>
     <td width="50%">
-      <img src="docs/images/pixelmate-measurement.png" alt="PixelMate 像素测量界面">
+      <img src="docs/images/pixelmate-overview.png" alt="PixelMate 主窗口">
       <br>
-      <strong>像素测量</strong><br>
-      查看总长度、水平/垂直距离与起止坐标。
+      <strong>工作区</strong><br>
+      在同一画布上查看图片和工具。
     </td>
     <td width="50%">
       <img src="docs/images/pixelmate-magnifier.png" alt="PixelMate 放大镜与取色界面">
